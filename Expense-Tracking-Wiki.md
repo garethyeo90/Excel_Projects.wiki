@@ -11,7 +11,6 @@ Resources:
 i) Creating Dynamic Range: https://www.techrepublic.com/blog/microsoft-office/populate-a-userform-combo-box-in-excel-with-a-dynamic-list/  
 ii) Linking Form to the Dynamic Range: https://contextures.com/Excel-VBA-ComboBox-Lists.html 
 4. Storing Form Data to spreadsheet:
-
 i) Method Example:
 Private Sub Submit_Click()
 Dim irow As Long
